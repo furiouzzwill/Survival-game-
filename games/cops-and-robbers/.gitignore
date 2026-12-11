@@ -1,0 +1,7 @@
+# Godot's import cache and editor state: rebuilt on first open
+.godot/
+*.translation
+# local screenshots and test output
+out/
+export/
+*.tmp

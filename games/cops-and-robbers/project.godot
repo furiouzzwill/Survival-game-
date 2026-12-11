@@ -1,0 +1,28 @@
+; Engine configuration file.
+config_version=5
+
+[application]
+config/name="Cops & Robbers (working title)"
+run/main_scene="res://main.tscn"
+config/features=PackedStringArray("4.7", "GL Compatibility")
+
+[autoload]
+Game="*res://scripts/game.gd"
+
+[display]
+window/size/viewport_width=1600
+window/size/viewport_height=900
+
+[physics]
+common/physics_ticks_per_second=60
+
+[rendering]
+
+limits/opengl/max_lights_per_object=16
+renderer/rendering_method="gl_compatibility"
+renderer/rendering_method.mobile="gl_compatibility"
+anti_aliasing/quality/msaa_3d=2
+
+[navigation]
+3d/default_cell_size=0.15
+3d/default_cell_height=0.1
