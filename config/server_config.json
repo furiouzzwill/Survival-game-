@@ -1,0 +1,16 @@
+{
+  "ServerName": "Survival Dev Server",
+  "Port": 24680,
+  "MaxPlayers": 32,
+  "PvpEnabled": true,
+  "WorldSeed": 1337,
+  "WorldSizeMeters": 8192,
+  "StartHour": 8.0,
+  "TimeScale": 8.0,
+  "StartSeason": "LateSummer",
+  "InfectedCapGlobal": 160,
+  "InfectedCapPerPlayer": 22,
+  "LootRespawnMinutes": 30,
+  "SaveIntervalSeconds": 60,
+  "ViewRadiusChunks": 6
+}

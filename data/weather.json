@@ -1,0 +1,176 @@
+[
+  {
+    "Name": "Clear",
+    "DisplayName": "Clear",
+    "MinDurationMin": 90,
+    "MaxDurationMin": 300,
+    "TempModC": 2,
+    "WindMin": 0.0,
+    "WindMax": 3,
+    "Precipitation": 0.0,
+    "FogDensity": 0.0,
+    "CloudCover": 0.1,
+    "Visibility": 1.0,
+    "NoiseMasking": 1.0,
+    "Lightning": false,
+    "Transitions": [
+      {
+        "To": "Clear",
+        "Weight": 2
+      },
+      {
+        "To": "Overcast",
+        "Weight": 5
+      },
+      {
+        "To": "Fog",
+        "Weight": 1.5
+      }
+    ]
+  },
+  {
+    "Name": "Overcast",
+    "DisplayName": "Overcast",
+    "MinDurationMin": 60,
+    "MaxDurationMin": 180,
+    "TempModC": -1,
+    "WindMin": 1,
+    "WindMax": 6,
+    "Precipitation": 0.0,
+    "FogDensity": 0.0,
+    "CloudCover": 0.75,
+    "Visibility": 0.9,
+    "NoiseMasking": 1.0,
+    "Lightning": false,
+    "Transitions": [
+      {
+        "To": "Clear",
+        "Weight": 4
+      },
+      {
+        "To": "Rain",
+        "Weight": 4
+      },
+      {
+        "To": "Fog",
+        "Weight": 2
+      },
+      {
+        "To": "Storm",
+        "Weight": 1
+      }
+    ]
+  },
+  {
+    "Name": "Fog",
+    "DisplayName": "Fog",
+    "MinDurationMin": 40,
+    "MaxDurationMin": 140,
+    "TempModC": -2,
+    "WindMin": 0.0,
+    "WindMax": 1.5,
+    "Precipitation": 0.0,
+    "FogDensity": 0.035,
+    "CloudCover": 0.6,
+    "Visibility": 0.35,
+    "NoiseMasking": 1.0,
+    "Lightning": false,
+    "Transitions": [
+      {
+        "To": "Clear",
+        "Weight": 3
+      },
+      {
+        "To": "Overcast",
+        "Weight": 4
+      }
+    ]
+  },
+  {
+    "Name": "Rain",
+    "DisplayName": "Rain",
+    "MinDurationMin": 30,
+    "MaxDurationMin": 120,
+    "TempModC": -4,
+    "WindMin": 2,
+    "WindMax": 8,
+    "Precipitation": 0.6,
+    "FogDensity": 0.008,
+    "CloudCover": 0.95,
+    "Visibility": 0.7,
+    "NoiseMasking": 0.7,
+    "Lightning": false,
+    "Transitions": [
+      {
+        "To": "Overcast",
+        "Weight": 5
+      },
+      {
+        "To": "Storm",
+        "Weight": 1.5
+      },
+      {
+        "To": "Fog",
+        "Weight": 1
+      }
+    ]
+  },
+  {
+    "Name": "Storm",
+    "DisplayName": "Thunderstorm",
+    "MinDurationMin": 20,
+    "MaxDurationMin": 70,
+    "TempModC": -6,
+    "WindMin": 8,
+    "WindMax": 16,
+    "Precipitation": 1.0,
+    "FogDensity": 0.012,
+    "CloudCover": 1.0,
+    "Visibility": 0.5,
+    "NoiseMasking": 0.45,
+    "Lightning": true,
+    "Transitions": [
+      {
+        "To": "Rain",
+        "Weight": 5
+      },
+      {
+        "To": "Overcast",
+        "Weight": 2
+      }
+    ]
+  },
+  {
+    "Name": "Snow",
+    "DisplayName": "Snow",
+    "MinDurationMin": 60,
+    "MaxDurationMin": 240,
+    "TempModC": -3,
+    "WindMin": 1,
+    "WindMax": 9,
+    "Precipitation": 0.7,
+    "FogDensity": 0.015,
+    "CloudCover": 0.95,
+    "Visibility": 0.55,
+    "NoiseMasking": 0.8,
+    "Lightning": false,
+    "Transitions": [
+      {
+        "To": "Overcast",
+        "Weight": 4
+      },
+      {
+        "To": "Snow",
+        "Weight": 2
+      },
+      {
+        "To": "Fog",
+        "Weight": 1
+      },
+      {
+        "To": "Clear",
+        "Weight": 1
+      }
+    ]
+  }
+]

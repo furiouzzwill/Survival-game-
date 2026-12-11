@@ -1,0 +1,69 @@
+[
+  {
+    "Name": "LateSummer",
+    "DisplayName": "Late Summer",
+    "LengthDays": 7,
+    "DayTempC": 27,
+    "NightTempC": 15,
+    "WeatherBias": [
+      {
+        "State": "Clear",
+        "Multiplier": 1.4
+      },
+      {
+        "State": "Storm",
+        "Multiplier": 1.3
+      },
+      {
+        "State": "Snow",
+        "Multiplier": 0
+      }
+    ]
+  },
+  {
+    "Name": "Autumn",
+    "DisplayName": "Autumn",
+    "LengthDays": 7,
+    "DayTempC": 14,
+    "NightTempC": 4,
+    "WeatherBias": [
+      {
+        "State": "Rain",
+        "Multiplier": 1.5
+      },
+      {
+        "State": "Fog",
+        "Multiplier": 1.6
+      },
+      {
+        "State": "Snow",
+        "Multiplier": 0.3
+      }
+    ]
+  },
+  {
+    "Name": "Winter",
+    "DisplayName": "Winter",
+    "LengthDays": 7,
+    "DayTempC": 1,
+    "NightTempC": -9,
+    "WeatherBias": [
+      {
+        "State": "Snow",
+        "Multiplier": 2.5
+      },
+      {
+        "State": "Rain",
+        "Multiplier": 0.4
+      },
+      {
+        "State": "Storm",
+        "Multiplier": 0.2
+      },
+      {
+        "State": "Clear",
+        "Multiplier": 0.8
+      }
+    ]
+  }
+]

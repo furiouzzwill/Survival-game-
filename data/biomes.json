@@ -1,0 +1,137 @@
+[
+  {
+    "Name": "Ocean",
+    "DisplayName": "Ocean",
+    "GroundColor": "#3a5a6a",
+    "GroundColorAlt": "#335262",
+    "TempOffsetC": 0.0,
+    "TreeDensity": 0.0,
+    "TreeModels": [],
+    "RockDensity": 0.0,
+    "BushDensity": 0.0,
+    "InfectedPerKm2": 0,
+    "TownChance": 0.0,
+    "LootTable": "Residential",
+    "MapColor": "#2b5d7e"
+  },
+  {
+    "Name": "Beach",
+    "DisplayName": "Coast",
+    "GroundColor": "#c9b98a",
+    "GroundColorAlt": "#bfae7d",
+    "TempOffsetC": 1.0,
+    "TreeDensity": 0.0,
+    "TreeModels": [],
+    "RockDensity": 0.4,
+    "BushDensity": 0.3,
+    "InfectedPerKm2": 5,
+    "TownChance": 0.65,
+    "LootTable": "Coastal",
+    "MapColor": "#d8c690"
+  },
+  {
+    "Name": "Farmland",
+    "DisplayName": "Farmland",
+    "GroundColor": "#8a9a4b",
+    "GroundColorAlt": "#9caa55",
+    "TempOffsetC": 1.0,
+    "TreeDensity": 0.15,
+    "TreeModels": [
+      "SM_Tree_Oak"
+    ],
+    "RockDensity": 0.2,
+    "BushDensity": 0.8,
+    "InfectedPerKm2": 8,
+    "TownChance": 0.75,
+    "LootTable": "Farm",
+    "MapColor": "#a3b15a"
+  },
+  {
+    "Name": "Forest",
+    "DisplayName": "Forest",
+    "GroundColor": "#4f6b2c",
+    "GroundColorAlt": "#5b7733",
+    "TempOffsetC": 0.0,
+    "TreeDensity": 2.2,
+    "TreeModels": [
+      "SM_Tree_Oak",
+      "SM_Tree_Oak",
+      "SM_Tree_Pine"
+    ],
+    "RockDensity": 0.6,
+    "BushDensity": 1.6,
+    "InfectedPerKm2": 5,
+    "TownChance": 0.4,
+    "LootTable": "Wilderness",
+    "MapColor": "#4b7a34"
+  },
+  {
+    "Name": "PineForest",
+    "DisplayName": "Pine Forest",
+    "GroundColor": "#3f5a2e",
+    "GroundColorAlt": "#4a6436",
+    "TempOffsetC": -3.0,
+    "TreeDensity": 2.6,
+    "TreeModels": [
+      "SM_Tree_Pine"
+    ],
+    "RockDensity": 1.0,
+    "BushDensity": 0.6,
+    "InfectedPerKm2": 4,
+    "TownChance": 0.3,
+    "LootTable": "Wilderness",
+    "MapColor": "#2f5a3a"
+  },
+  {
+    "Name": "Swamp",
+    "DisplayName": "Swamp",
+    "GroundColor": "#4d5233",
+    "GroundColorAlt": "#3f4a2f",
+    "TempOffsetC": 2.5,
+    "TreeDensity": 1.1,
+    "TreeModels": [
+      "SM_Tree_Dead",
+      "SM_Tree_Oak"
+    ],
+    "RockDensity": 0.0,
+    "BushDensity": 2.0,
+    "InfectedPerKm2": 10,
+    "TownChance": 0.2,
+    "LootTable": "Wilderness",
+    "MapColor": "#5e6640"
+  },
+  {
+    "Name": "Mountain",
+    "DisplayName": "Mountains",
+    "GroundColor": "#d9dde0",
+    "GroundColorAlt": "#8c8f8a",
+    "TempOffsetC": -6.0,
+    "TreeDensity": 0.35,
+    "TreeModels": [
+      "SM_Tree_Pine"
+    ],
+    "RockDensity": 2.2,
+    "BushDensity": 0.0,
+    "InfectedPerKm2": 2,
+    "TownChance": 0.08,
+    "LootTable": "Wilderness",
+    "MapColor": "#e4e7ea"
+  },
+  {
+    "Name": "TheBurn",
+    "DisplayName": "The Burn",
+    "GroundColor": "#3b3632",
+    "GroundColorAlt": "#4a423b",
+    "TempOffsetC": 1.5,
+    "TreeDensity": 0.9,
+    "TreeModels": [
+      "SM_Tree_Dead"
+    ],
+    "RockDensity": 0.8,
+    "BushDensity": 0.0,
+    "InfectedPerKm2": 16,
+    "TownChance": 0.6,
+    "LootTable": "Military",
+    "MapColor": "#5a3f36"
+  }
+]

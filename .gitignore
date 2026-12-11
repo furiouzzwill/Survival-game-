@@ -1,0 +1,21 @@
+# Godot
+.godot/
+/android/
+*.translation
+export_presets.cfg
+# Builds / bakes
+/build/
+/export/
+# Blender
+*.blend1
+*.blend2
+# OS / editors
+.DS_Store
+Thumbs.db
+.vscode/
+*.tmp
+# Unreal (when the port starts)
+unreal/**/Binaries/
+unreal/**/DerivedDataCache/
+unreal/**/Intermediate/
+unreal/**/Saved/

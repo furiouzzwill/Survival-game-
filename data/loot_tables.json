@@ -1,0 +1,318 @@
+[
+  {
+    "Name": "Coastal",
+    "Tier": 1,
+    "RollsMin": 0,
+    "RollsMax": 2,
+    "Entries": [
+      {
+        "Item": "Apple",
+        "Weight": 30,
+        "MinQty": 1,
+        "MaxQty": 1
+      },
+      {
+        "Item": "WaterBottle",
+        "Weight": 22,
+        "MinQty": 1,
+        "MaxQty": 1
+      },
+      {
+        "Item": "Soda",
+        "Weight": 18,
+        "MinQty": 1,
+        "MaxQty": 1
+      },
+      {
+        "Item": "Bandage",
+        "Weight": 16,
+        "MinQty": 1,
+        "MaxQty": 1
+      },
+      {
+        "Item": "CannedPeaches",
+        "Weight": 10,
+        "MinQty": 1,
+        "MaxQty": 1
+      },
+      {
+        "Item": "BaseballBat",
+        "Weight": 4,
+        "MinQty": 1,
+        "MaxQty": 1
+      }
+    ]
+  },
+  {
+    "Name": "Residential",
+    "Tier": 1,
+    "RollsMin": 1,
+    "RollsMax": 3,
+    "Entries": [
+      {
+        "Item": "CannedBeans",
+        "Weight": 18,
+        "MinQty": 1,
+        "MaxQty": 1
+      },
+      {
+        "Item": "CannedPeaches",
+        "Weight": 14,
+        "MinQty": 1,
+        "MaxQty": 1
+      },
+      {
+        "Item": "Soda",
+        "Weight": 14,
+        "MinQty": 1,
+        "MaxQty": 1
+      },
+      {
+        "Item": "WaterBottle",
+        "Weight": 14,
+        "MinQty": 1,
+        "MaxQty": 1
+      },
+      {
+        "Item": "Bandage",
+        "Weight": 12,
+        "MinQty": 1,
+        "MaxQty": 1
+      },
+      {
+        "Item": "Painkillers",
+        "Weight": 6,
+        "MinQty": 1,
+        "MaxQty": 1
+      },
+      {
+        "Item": "BaseballBat",
+        "Weight": 6,
+        "MinQty": 1,
+        "MaxQty": 1
+      },
+      {
+        "Item": "WoolHat",
+        "Weight": 6,
+        "MinQty": 1,
+        "MaxQty": 1
+      },
+      {
+        "Item": "WinterJacket",
+        "Weight": 4,
+        "MinQty": 1,
+        "MaxQty": 1
+      },
+      {
+        "Item": "RainCoat",
+        "Weight": 4,
+        "MinQty": 1,
+        "MaxQty": 1
+      },
+      {
+        "Item": "ChocolateBar",
+        "Weight": 8,
+        "MinQty": 1,
+        "MaxQty": 1
+      },
+      {
+        "Item": "Pistol",
+        "Weight": 1.5,
+        "MinQty": 1,
+        "MaxQty": 1
+      },
+      {
+        "Item": "Ammo9mm",
+        "Weight": 3,
+        "MinQty": 4,
+        "MaxQty": 12
+      }
+    ]
+  },
+  {
+    "Name": "Farm",
+    "Tier": 1,
+    "RollsMin": 1,
+    "RollsMax": 3,
+    "Entries": [
+      {
+        "Item": "Apple",
+        "Weight": 30,
+        "MinQty": 1,
+        "MaxQty": 3
+      },
+      {
+        "Item": "WaterBottle",
+        "Weight": 14,
+        "MinQty": 1,
+        "MaxQty": 1
+      },
+      {
+        "Item": "FireAxe",
+        "Weight": 7,
+        "MinQty": 1,
+        "MaxQty": 1
+      },
+      {
+        "Item": "RainCoat",
+        "Weight": 8,
+        "MinQty": 1,
+        "MaxQty": 1
+      },
+      {
+        "Item": "WoolHat",
+        "Weight": 6,
+        "MinQty": 1,
+        "MaxQty": 1
+      },
+      {
+        "Item": "CannedBeans",
+        "Weight": 12,
+        "MinQty": 1,
+        "MaxQty": 1
+      },
+      {
+        "Item": "HuntingRifle",
+        "Weight": 1.5,
+        "MinQty": 1,
+        "MaxQty": 1
+      },
+      {
+        "Item": "Ammo308",
+        "Weight": 3,
+        "MinQty": 3,
+        "MaxQty": 8
+      },
+      {
+        "Item": "HikingBackpack",
+        "Weight": 3,
+        "MinQty": 1,
+        "MaxQty": 1
+      }
+    ]
+  },
+  {
+    "Name": "Wilderness",
+    "Tier": 2,
+    "RollsMin": 1,
+    "RollsMax": 3,
+    "Entries": [
+      {
+        "Item": "CannedBeans",
+        "Weight": 16,
+        "MinQty": 1,
+        "MaxQty": 1
+      },
+      {
+        "Item": "WaterBottle",
+        "Weight": 16,
+        "MinQty": 1,
+        "MaxQty": 1
+      },
+      {
+        "Item": "WinterJacket",
+        "Weight": 10,
+        "MinQty": 1,
+        "MaxQty": 1
+      },
+      {
+        "Item": "WoolHat",
+        "Weight": 10,
+        "MinQty": 1,
+        "MaxQty": 1
+      },
+      {
+        "Item": "HikingBackpack",
+        "Weight": 6,
+        "MinQty": 1,
+        "MaxQty": 1
+      },
+      {
+        "Item": "HuntingRifle",
+        "Weight": 4,
+        "MinQty": 1,
+        "MaxQty": 1
+      },
+      {
+        "Item": "Ammo308",
+        "Weight": 8,
+        "MinQty": 3,
+        "MaxQty": 10
+      },
+      {
+        "Item": "Antibiotics",
+        "Weight": 6,
+        "MinQty": 1,
+        "MaxQty": 1
+      },
+      {
+        "Item": "Bandage",
+        "Weight": 12,
+        "MinQty": 1,
+        "MaxQty": 1
+      }
+    ]
+  },
+  {
+    "Name": "Military",
+    "Tier": 3,
+    "RollsMin": 2,
+    "RollsMax": 4,
+    "Entries": [
+      {
+        "Item": "HuntingRifle",
+        "Weight": 10,
+        "MinQty": 1,
+        "MaxQty": 1
+      },
+      {
+        "Item": "Pistol",
+        "Weight": 12,
+        "MinQty": 1,
+        "MaxQty": 1
+      },
+      {
+        "Item": "Ammo308",
+        "Weight": 18,
+        "MinQty": 5,
+        "MaxQty": 15
+      },
+      {
+        "Item": "Ammo9mm",
+        "Weight": 18,
+        "MinQty": 12,
+        "MaxQty": 30
+      },
+      {
+        "Item": "Antibiotics",
+        "Weight": 12,
+        "MinQty": 1,
+        "MaxQty": 1
+      },
+      {
+        "Item": "BloodBag",
+        "Weight": 6,
+        "MinQty": 1,
+        "MaxQty": 1
+      },
+      {
+        "Item": "HikingBackpack",
+        "Weight": 8,
+        "MinQty": 1,
+        "MaxQty": 1
+      },
+      {
+        "Item": "WinterJacket",
+        "Weight": 8,
+        "MinQty": 1,
+        "MaxQty": 1
+      },
+      {
+        "Item": "ChocolateBar",
+        "Weight": 8,
+        "MinQty": 1,
+        "MaxQty": 1
+      }
+    ]
+  }
+]
